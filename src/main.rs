@@ -1,6 +1,7 @@
 #![windows_subsystem = "windows"]
 //! lumra: a light macOS-style menu bar, dock and search box for Windows 11.
 mod activity;
+mod adapt;
 mod app;
 mod appbar;
 mod apps;
@@ -42,6 +43,7 @@ mod nets;
 mod notes;
 mod overview;
 mod own;
+mod pack;
 mod pace;
 mod page;
 mod peek;
