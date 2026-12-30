@@ -180,6 +180,13 @@ pub fn fetch() -> io::Result<()> {
     fetch_to(&folder())
 }
 
+pub fn get() -> io::Result<()> {
+    if !here() {
+        fetch()?;
+    }
+    cfg::set("icons", "mac", "true")
+}
+
 fn fetch_to(dir: &Path) -> io::Result<()> {
     let part = dir.join(format!("{NAME}.part"));
     let _ = fs::remove_dir_all(&part);

@@ -36,7 +36,7 @@ A light, macOS style desktop for Windows 11: menu bar, Dock, Island, search, Ove
 
 ## Coming from mac-shell
 
-That was the name of this project until 0.1.0. Download the new version and run its `Install.cmd`: your settings, pins, notes and wallpaper come along.
+That was the name of this project until 0.1.0. Download the new version and run it: your settings, pins, notes and wallpaper come along.
 
 ## Pictures
 
@@ -120,14 +120,14 @@ So it is about as fast as Windows' index at what that is best at, and many times
 
 You need Windows 11, 64-bit.
 
-1. Download `lumra-<version>-x64.zip` from [Releases](https://github.com/nylla8444/lumra/releases/latest) and extract it.
-2. Double-click **Install.cmd**. It installs for you only and needs no administrator.
+1. Download `lumra-setup-<version>.exe` from [Releases](https://github.com/nylla8444/lumra/releases/latest).
+2. Double-click it and choose **Install**. It installs for you only and needs no administrator.
 
 Windows will probably warn you: the program is new and not signed, because a certificate costs money every year. If you would rather not trust a download, [build it yourself](#build-it-yourself). `SHA256SUMS.txt` beside the downloads has their checksums.
 
-**What the installer changes.** It copies Lumra to `%USERPROFILE%\.config\lumra`, starts it with Windows and adds it to the Start menu. It also does four things you can leave out, by running `Install.cmd` in a terminal with these words behind it:
+**What the installer changes.** It copies Lumra to `%USERPROFILE%\.config\lumra`, starts it with Windows and adds it to the Start menu. It also does four things, and each has a switch in the setup:
 
-| Also does this | Leave it out |
+| Also does this | With the scripts, leave it out with |
 |---|---|
 | sets the wallpaper | `-KeepWallpaper` |
 | turns off Windows' suggestions, ads and silent app installs | `-KeepSuggestions` |
@@ -136,9 +136,11 @@ Windows will probably warn you: the program is new and not signed, because a cer
 
 The old values are written down first.
 
-**To update**, download the new version and run its `Install.cmd`. Your settings and your wallpaper stay.
+**To update**, download the new version and run it. Your settings and your wallpaper stay.
 
-**To remove it**, double-click **Uninstall.cmd** in the same folder. It puts back everything above. Your settings stay in `%USERPROFILE%\.config\lumra`; `Uninstall.cmd -All` removes them too.
+**To remove it**, open Windows' Settings, **Apps, Installed apps**, and choose Lumra. It puts back everything above. Your settings stay in `%USERPROFILE%\.config\lumra`, unless you switch on that they go too.
+
+**Without the window**: `lumra-setup-<version>.exe /S` installs or updates silently, and `/icons` also downloads the icons. Or take `lumra-<version>-x64.zip`, which has the same as scripts: `Install.cmd`, and `Uninstall.cmd`, where `-All` removes your settings too.
 
 ## First steps
 
